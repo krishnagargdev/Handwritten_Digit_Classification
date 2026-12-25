@@ -128,7 +128,7 @@ Handwritten-Digit-Classification/
 
 **KRISHNA GARG**
 
-GitHub: [krishnagarg.dev](https://github.com/krishnagarg.dev)
+GitHub: [krishnagargdev](https://github.com/krishnagargdev)
 
 ---
 
